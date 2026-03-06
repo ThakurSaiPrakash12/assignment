@@ -1,0 +1,100 @@
+/* Responsive Design Enhancements */
+
+/* Small Mobile Devices */
+@media (max-width: 375px) {
+  .welcome-content,
+  .login-content,
+  .create-account-content,
+  .account-settings-content {
+    padding: 32px 20px;
+  }
+
+  .welcome-content h1,
+  .login-content h1,
+  .create-account-content h1 {
+    font-size: 24px;
+  }
+
+  .btn {
+    padding: 14px;
+    font-size: 15px;
+  }
+}
+
+/* Medium and Large Screens */
+@media (min-width: 768px) {
+  .welcome-container,
+  .login-container,
+  .create-account-container,
+  .account-settings-container {
+    padding: 40px;
+  }
+
+  .welcome-content,
+  .login-content,
+  .create-account-content,
+  .account-settings-content {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  }
+}
+
+/* Landscape Mode for Mobile */
+@media (max-height: 600px) and (orientation: landscape) {
+  .welcome-container {
+    align-items: center;
+  }
+
+  .welcome-content {
+    border-radius: 20px;
+  }
+
+  .login-content,
+  .create-account-content,
+  .account-settings-content {
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+}
+
+/* Touch Device Improvements */
+@media (hover: none) and (pointer: coarse) {
+  .btn,
+  .btn-login,
+  .btn-create-account {
+    min-height: 48px; /* Better touch target */
+  }
+
+  .form-group input,
+  .radio-option {
+    min-height: 44px;
+  }
+}
+
+/* Prefers Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .btn-primary,
+  .btn-login,
+  .btn-create-account {
+    border: 2px solid #fff;
+  }
+
+  .form-group input:focus {
+    outline: 3px solid #7c3aed;
+  }
+}
+
+/* Dark Mode Support (Optional Enhancement) */
+@media (prefers-color-scheme: dark) {
+  /* You can add dark mode styles here if desired */
+}
